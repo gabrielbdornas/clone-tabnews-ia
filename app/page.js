@@ -44,7 +44,7 @@ export default function Home() {
       <Confete />
       <h1>Em construção</h1>
       <p>
-        Estamos neste exato momento reconstruindo o tabnew, um lugar na internet
+        Estamos neste exato momento reconstruindo o tabnews, um lugar na internet
         para quem trabalha com Tecnologia e precisa consumir conteúdo com valor
         concreto.
       </p>
