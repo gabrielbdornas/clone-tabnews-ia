@@ -6,7 +6,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pt-BR">
+    // Extensões do navegador (ex.: LanguageTool) adicionam atributos ao <html>
+    // antes da hidratação; isto evita o aviso de divergência nesta tag.
+    <html lang="pt-BR" suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );
