@@ -1,0 +1,11 @@
+# Gerados pelo build
+.next
+out
+build
+
+# Skills de terceiros
+.agents
+.claude
+skills-lock.json
+
+package-lock.json

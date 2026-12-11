@@ -21,7 +21,18 @@ npm install     # instala as dependências
 npm run dev     # servidor de desenvolvimento (next dev)
 npm run build   # build de produção (next build)
 npm run start   # sobe o build de produção (next start)
+
+npm run lint          # verifica o código (ESLint)
+npm run format        # formata os arquivos (Prettier)
+npm run format:check  # só verifica a formatação, sem alterar nada
 ```
+
+## Qualidade de código
+
+- **ESLint** aponta problemas no código, com as regras do Next.js (`eslint.config.mjs`).
+- **Prettier** cuida da formatação, com o estilo padrão (`.prettierrc`).
+
+Ao terminar uma alteração, rode `npm run format` e `npm run lint` e corrija os erros apontados antes de fazer commit.
 
 ## Convenções
 
