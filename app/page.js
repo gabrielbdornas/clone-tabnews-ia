@@ -42,7 +42,7 @@ export default function Home() {
   return (
     <main>
       <Confete />
-      <h1>Em construção</h1   >
+      <h1>Em construção</h1>
       <p>
         Estamos neste exato momento reconstruindo o tabnews, um lugar na
         internet para quem trabalha com Tecnologia e precisa consumir conteúdo
@@ -54,7 +54,6 @@ export default function Home() {
         </Suspense>
       </p>
       <a href="https://www.tabnews.com.br">Visitar o TabNews oficial</a>
-      <a href="/">Voltar ao início</a>
     </main>
   );
 }
