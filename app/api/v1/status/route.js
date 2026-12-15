@@ -21,7 +21,7 @@ export async function GET() {
   return Response.json({
     updated_at: updatedAt,
     dependencies: {
-      database: { version: "18.0", max_connections, opened_connections },
+      database: { version, max_connections, opened_connections },
     },
   });
 }

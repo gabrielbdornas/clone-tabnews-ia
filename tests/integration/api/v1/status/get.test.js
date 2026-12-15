@@ -36,9 +36,3 @@ describe("GET /api/v1/status", () => {
     expect(corpo.dependencies.database.version).toMatch(/^19\.0/);
   });
 });
-
-describe("GET /api/v1/status (erro proposital)", () => {
-  test("acessa a rota sem verificar nada", async () => {
-    await fetch(`${urlBase}/api/v1/status`);
-  });
-});
