@@ -42,7 +42,7 @@ export default function Home() {
   return (
     <main>
       <Confete />
-      <h1>Site no ar</h1>
+      <h1>Em construção</h1>
       <p>
         Estamos neste exato momento reconstruindo o tabnews, um lugar na
         internet para quem trabalha com Tecnologia e precisa consumir conteúdo
