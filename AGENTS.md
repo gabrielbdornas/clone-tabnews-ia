@@ -11,6 +11,7 @@ Este arquivo dá contexto aos agentes de IA sobre este repositório.
 - **Next.js** com App Router (diretório `app/`)
 - **React**
 - JavaScript, sem TypeScript
+- **Node.js 26**, fixado em `engines.node` no `package.json` (lido pelo CI) e no `.nvmrc` (lido pelo nvm: `nvm install`). Ao trocar de versão, altere os dois.
 
 As versões exatas das dependências estão no `package.json`.
 
