@@ -13,5 +13,7 @@ export default defineConfig({
     // para que um não interfira no outro (ex.: número de conexões abertas).
     fileParallelism: false,
     testTimeout: 15000,
+    // Falha o teste que termina sem executar nenhum expect.
+    expect: { requireAssertions: true },
   },
 });

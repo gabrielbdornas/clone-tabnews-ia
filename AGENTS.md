@@ -51,11 +51,13 @@ docker exec -it postgres-dev psql -U local_user -d local_db   # abre o psql no b
 - `tests/servidor.js` (globalSetup do Vitest) espera o banco responder, sobe o `next start` na porta 3100 e o desliga no fim. Nos testes, a URL do servidor vem de `inject("urlBase")`.
 - O `vitest.config.mjs` carrega o `.env.development`, então o servidor e os testes usam o mesmo banco local.
 - Os arquivos de teste rodam um por vez (`fileParallelism: false`), porque compartilham o mesmo servidor e banco.
+- O ESLint bloqueia mocks em `tests/` (`vi.mock`, `vi.fn`, `vi.spyOn` etc.), com a regra `vitest/no-restricted-vi-methods`.
+- Todo teste precisa executar pelo menos um `expect`: com `expect.requireAssertions`, o Vitest falha o teste que termina sem nenhum.
 - O CI roda `npm test` em todo pull request (`.github/workflows/tests.yaml`).
 
 ## Qualidade de código
 
-- **ESLint** aponta problemas no código, com as regras do Next.js (`eslint.config.mjs`).
+- **ESLint** aponta problemas no código, com as regras recomendadas do JavaScript (`@eslint/js`) e as do Next.js (`eslint.config.mjs`). O `@eslint/js` deve ficar na mesma versão principal do `eslint`.
   Nos arquivos de teste (`tests/**/*.test.js`), também valem as regras recomendadas do Vitest (`@vitest/eslint-plugin`).
 - **Prettier** cuida da formatação, com o estilo padrão (`.prettierrc`).
 
