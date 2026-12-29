@@ -65,6 +65,23 @@ Ao terminar uma alteração, rode `npm run format` e `npm run lint` e corrija os
 - Idioma do conteúdo e das mensagens de commit: **português (pt-BR)**.
 - Branch principal: `main`.
 
+## Fluxo de trabalho (GitHub Flow)
+
+**Regra: toda alteração segue o GitHub Flow.** Nunca faça commit direto na `main`.
+
+1. Parta sempre da `main` atualizada: `git switch main && git pull --ff-only`.
+2. Crie uma branch com nome curto e descritivo: `git switch -c nome-da-branch`.
+3. Faça os commits, envie a branch (`git push -u origin nome-da-branch`) e abra um pull request para a `main`.
+4. Faça o merge só depois que o CI passar.
+5. Depois do merge, apague a branch remota e a local:
+
+```bash
+git switch main && git pull --ff-only
+git push origin --delete nome-da-branch   # se o GitHub ainda não a apagou no merge
+git branch -d nome-da-branch
+git fetch --prune                         # remove a referência à branch remota apagada
+```
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
